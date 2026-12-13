@@ -1,0 +1,1279 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Tian Cui (崔添) — Undergraduate student in Mathematics at Shandong University. Research in reinforcement learning, formal mathematics (AI4Math), and automated theorem proving." />
+  <meta name="theme-color" content="#f9f8f5" />
+  <title>Tian Cui (崔添)</title>
+  <link rel="canonical" href="https://tristan-sdu.github.io/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Tian Cui (崔添)" />
+  <meta property="og:description" content="Undergraduate student in Mathematics at Shandong University and Research Intern at AMSS, CAS. Research in formal mathematics and AI for mathematics." />
+  <meta property="og:url" content="https://tristan-sdu.github.io/" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2716%27 fill=%27%233d636e%27/%3E%3Ctext x=%2750%25%27 y=%2754%25%27 dominant-baseline=%27middle%27 text-anchor=%27middle%27 fill=%27%23f8f7f3%27 font-family=%27Georgia,serif%27 font-size=%2728%27 font-weight=%27600%27%3ETC%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Inter:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+
+    :root {
+      --bg: #f8f7f3;
+      --surface: rgba(255, 255, 255, 0.86);
+      --surface-solid: #ffffff;
+      --surface-tint: rgba(244, 246, 244, 0.78);
+      --sidebar-bg: rgba(255, 255, 255, 0.78);
+      --nav-bg: rgba(248, 247, 243, 0.78);
+
+      --ink: #242d31;
+      --heading: #141d21;
+      --muted: #4b575c;
+      --faint: #5e6b70;
+
+      --accent: #3d636e;
+      --accent-deep: #294851;
+      --accent-soft: rgba(61, 99, 110, 0.08);
+      --sage: #5c7c6d;
+      --sage-soft: rgba(92, 124, 109, 0.1);
+      --clay: #a86454;
+      --clay-soft: rgba(168, 100, 84, 0.11);
+
+      --border: rgba(24, 34, 38, 0.085);
+      --border-strong: rgba(24, 34, 38, 0.15);
+      --shadow-card: 0 1px 2px rgba(24, 34, 38, 0.03), 0 20px 54px -16px rgba(24, 34, 38, 0.075);
+      --shadow-soft: 0 8px 26px -10px rgba(24, 34, 38, 0.08);
+
+      --serif: 'Newsreader', Georgia, 'Noto Serif SC', serif;
+      --sans: 'Inter', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      --mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+      --max-width: 1180px;
+      --date-col: 144px;
+    }
+
+    [data-theme="dark"] {
+      --bg: #111518;
+      --surface: rgba(22, 27, 31, 0.84);
+      --surface-solid: #171d21;
+      --surface-tint: rgba(30, 37, 42, 0.76);
+      --sidebar-bg: rgba(22, 27, 31, 0.78);
+      --nav-bg: rgba(17, 21, 24, 0.8);
+
+      --ink: #cfd7da;
+      --heading: #eef2f3;
+      --muted: #93a0a6;
+      --faint: #6c7980;
+
+      --accent: #7fb0be;
+      --accent-deep: #a4cdd8;
+      --accent-soft: rgba(127, 176, 190, 0.12);
+      --sage: #8ab39f;
+      --sage-soft: rgba(138, 179, 159, 0.13);
+      --clay: #d99382;
+      --clay-soft: rgba(217, 147, 130, 0.15);
+
+      --border: rgba(255, 255, 255, 0.085);
+      --border-strong: rgba(255, 255, 255, 0.15);
+      --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.2), 0 24px 60px -16px rgba(0, 0, 0, 0.45);
+      --shadow-soft: 0 10px 28px -10px rgba(0, 0, 0, 0.4);
+    }
+
+    html {
+      background: var(--bg);
+      scroll-behavior: smooth;
+      scroll-padding-top: 86px;
+    }
+
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: transparent;
+      font-family: var(--sans);
+      font-size: 15px;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+      transition: color 0.25s ease;
+    }
+
+    /* Clean, luminous watercolor atmosphere (no muddy multiply blend) */
+    .ambient-bg {
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+      overflow: hidden;
+      background:
+        radial-gradient(62vw 52vw at 8% 6%, rgba(196, 219, 226, 0.44), transparent 64%),
+        radial-gradient(54vw 48vw at 92% 14%, rgba(214, 228, 217, 0.42), transparent 62%),
+        radial-gradient(50vw 44vw at 78% 92%, rgba(235, 218, 206, 0.42), transparent 65%),
+        radial-gradient(45vw 40vw at 18% 86%, rgba(224, 219, 232, 0.28), transparent 60%),
+        var(--bg);
+      transition: background 0.35s ease;
+    }
+
+    [data-theme="dark"] .ambient-bg {
+      background:
+        radial-gradient(58vw 48vw at 10% 8%, rgba(58, 96, 108, 0.24), transparent 65%),
+        radial-gradient(52vw 46vw at 90% 18%, rgba(62, 92, 78, 0.2), transparent 62%),
+        radial-gradient(48vw 42vw at 75% 90%, rgba(112, 76, 66, 0.16), transparent 65%),
+        var(--bg);
+    }
+
+    .ambient-orb {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(95px);
+      opacity: 0.45;
+      will-change: transform;
+    }
+
+    .orb-1 {
+      width: 44vw;
+      height: 44vw;
+      top: -12vw;
+      left: -8vw;
+      background: radial-gradient(circle, rgba(164, 198, 208, 0.52), transparent 70%);
+      animation: float-a 28s ease-in-out infinite alternate;
+    }
+
+    .orb-2 {
+      width: 40vw;
+      height: 40vw;
+      right: -10vw;
+      bottom: -8vw;
+      background: radial-gradient(circle, rgba(176, 204, 188, 0.48), transparent 70%);
+      animation: float-b 34s ease-in-out infinite alternate;
+    }
+
+    [data-theme="dark"] .ambient-orb { opacity: 0.2; }
+
+    @keyframes float-a {
+      0% { transform: translate(0, 0) scale(1); }
+      100% { transform: translate(6vw, 5vh) scale(1.08); }
+    }
+    @keyframes float-b {
+      0% { transform: translate(0, 0) scale(1); }
+      100% { transform: translate(-5vw, -6vh) scale(1.1); }
+    }
+
+    .masthead, .page-layout, footer { position: relative; z-index: 1; }
+
+    a { color: var(--accent); text-decoration: none; transition: color 0.16s ease; }
+    a:hover { color: var(--accent-deep); text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+    img { display: block; max-width: 100%; }
+    button { font: inherit; color: inherit; }
+    ::selection { background: var(--accent); color: #ffffff; }
+
+    .container { width: min(var(--max-width), calc(100% - 48px)); margin-inline: auto; }
+
+    /* Airy translucent glass masthead */
+    .masthead {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: var(--nav-bg);
+      border-bottom: 1px solid var(--border);
+      backdrop-filter: blur(20px) saturate(1.15);
+      -webkit-backdrop-filter: blur(20px) saturate(1.15);
+    }
+
+    .masthead-inner {
+      display: flex;
+      min-height: 64px;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .site-title {
+      display: inline-flex;
+      align-items: baseline;
+      gap: 8px;
+      color: var(--heading);
+      font-family: var(--serif);
+      font-size: 1.24rem;
+      font-weight: 600;
+      letter-spacing: -0.015em;
+      text-decoration: none;
+    }
+    .site-title:hover { color: var(--heading); text-decoration: none; }
+    .site-title .zh-mark {
+      font-family: var(--sans);
+      font-size: 0.84rem;
+      font-weight: 400;
+      color: var(--faint);
+    }
+
+    .nav-right {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .site-nav {
+      display: flex;
+      align-items: center;
+      gap: 2px;
+    }
+
+    .site-nav a {
+      padding: 6px 11px;
+      color: var(--muted);
+      border-radius: 999px;
+      font-size: 0.84rem;
+      font-weight: 500;
+      text-decoration: none;
+      transition: background 0.16s ease, color 0.16s ease;
+    }
+
+    .site-nav a:hover {
+      color: var(--heading);
+      background: var(--accent-soft);
+      text-decoration: none;
+    }
+
+    .site-nav a.active {
+      color: var(--heading);
+      background: var(--accent-soft);
+      font-weight: 600;
+    }
+
+    .icon-btn {
+      width: 34px;
+      height: 34px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--muted);
+      display: inline-grid;
+      place-items: center;
+      cursor: pointer;
+      font-size: 0.82rem;
+      transition: all 0.16s ease;
+    }
+    .icon-btn:hover {
+      color: var(--heading);
+      border-color: var(--border-strong);
+      background: var(--surface-solid);
+    }
+
+    .nav-toggle { display: none; }
+
+    /* Two-column layout (Hao Shen structure, elevated proportions) */
+    .page-layout {
+      display: grid;
+      grid-template-columns: 268px minmax(0, 1fr);
+      gap: clamp(32px, 4vw, 52px);
+      padding: 44px 0 80px;
+      align-items: start;
+    }
+
+    /* Sticky Sidebar Profile */
+    .author-profile {
+      position: sticky;
+      top: 92px;
+      padding: 28px 24px 24px;
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      background: var(--sidebar-bg);
+      box-shadow: var(--shadow-card);
+      backdrop-filter: blur(22px);
+      -webkit-backdrop-filter: blur(22px);
+    }
+
+    .author-photo {
+      width: 152px;
+      height: 152px;
+      margin: 0 auto 20px;
+      border-radius: 50%;
+      overflow: hidden;
+      padding: 4px;
+      background: linear-gradient(140deg, rgba(164, 198, 208, 0.65), rgba(182, 204, 188, 0.55), rgba(217, 176, 160, 0.5));
+      box-shadow: 0 12px 30px -10px rgba(24, 34, 38, 0.18);
+    }
+
+    .author-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: 50% 46%;
+      border-radius: 50%;
+      background: var(--bg);
+    }
+
+    .author-header {
+      text-align: center;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .author-name {
+      margin: 0;
+      font-family: var(--serif);
+      font-size: 1.48rem;
+      font-weight: 600;
+      color: var(--heading);
+      line-height: 1.2;
+      letter-spacing: -0.01em;
+    }
+
+    .author-zh {
+      display: block;
+      margin-top: 3px;
+      font-family: var(--sans);
+      font-size: 0.86rem;
+      font-weight: 500;
+      color: var(--faint);
+    }
+
+    .author-tagline {
+      margin: 10px 0 0;
+      color: var(--muted);
+      font-size: 0.82rem;
+      line-height: 1.55;
+    }
+
+    .profile-list {
+      margin: 18px 0 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      gap: 9px;
+    }
+
+    .profile-list li {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    .profile-list i {
+      width: 16px;
+      text-align: center;
+      color: var(--sage);
+      font-size: 0.82rem;
+      flex-shrink: 0;
+    }
+
+    .profile-list a { color: var(--muted); }
+    .profile-list a:hover { color: var(--heading); }
+
+    /* Main Content Card */
+    .main-content {
+      min-width: 0;
+      padding: 44px 48px 20px;
+      border: 1px solid var(--border);
+      border-radius: 26px;
+      background: var(--surface);
+      box-shadow: var(--shadow-card);
+      backdrop-filter: blur(22px);
+      -webkit-backdrop-filter: blur(22px);
+    }
+
+    .content-section {
+      padding: 0 0 46px;
+      scroll-margin-top: 86px;
+    }
+
+    .content-section + .content-section {
+      padding-top: 38px;
+      border-top: 1px solid var(--border);
+    }
+
+    .kicker {
+      margin: 0 0 8px;
+      font-family: var(--mono);
+      font-size: 0.72rem;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: var(--sage);
+    }
+
+    h1 {
+      margin: 0 0 12px;
+      font-family: var(--serif);
+      font-size: clamp(2rem, 3.4vw, 2.65rem);
+      font-weight: 600;
+      letter-spacing: -0.025em;
+      line-height: 1.16;
+      color: var(--heading);
+    }
+
+    .degree-line {
+      margin: 0 0 22px;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+
+    .bio p {
+      margin: 0 0 14px;
+      color: var(--ink);
+    }
+
+    .bio strong { color: var(--heading); font-weight: 600; }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      margin-top: 22px;
+    }
+
+    .action-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 8px 15px;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface-solid);
+      color: var(--heading);
+      font-size: 0.82rem;
+      font-weight: 500;
+      cursor: pointer;
+      text-decoration: none;
+      box-shadow: 0 2px 8px rgba(24, 34, 38, 0.04);
+      transition: transform 0.16s ease, border-color 0.16s ease, background 0.16s ease;
+    }
+
+    .action-pill:hover {
+      transform: translateY(-1px);
+      border-color: var(--accent);
+      color: var(--accent-deep);
+      text-decoration: none;
+    }
+
+    .action-pill.primary {
+      background: var(--heading);
+      color: var(--bg);
+      border-color: var(--heading);
+    }
+    .action-pill.primary:hover {
+      opacity: 0.9;
+      color: var(--bg);
+    }
+
+    /* Section Headings */
+    .sec-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 22px;
+    }
+
+    h2 {
+      margin: 0;
+      font-family: var(--serif);
+      font-size: 1.52rem;
+      font-weight: 600;
+      letter-spacing: -0.015em;
+      color: var(--heading);
+      line-height: 1.25;
+    }
+
+    .sec-sub {
+      font-family: var(--mono);
+      font-size: 0.74rem;
+      font-weight: 500;
+      color: var(--faint);
+    }
+
+    /* News */
+    .news-list { margin: 0; padding: 0; list-style: none; }
+
+    .news-item {
+      display: grid;
+      grid-template-columns: var(--date-col) minmax(0, 1fr);
+      gap: 20px;
+      padding: 11px 0;
+      border-bottom: 1px dashed var(--border);
+      font-size: 0.87rem;
+      align-items: baseline;
+    }
+
+    .news-item:last-child { border-bottom: 0; }
+
+    .news-date {
+      font-family: var(--mono);
+      font-size: 0.76rem;
+      font-weight: 500;
+      color: var(--faint);
+      white-space: nowrap;
+    }
+
+    .news-item strong { color: var(--heading); font-weight: 600; }
+
+    .badge-new {
+      display: inline-block;
+      margin-left: 7px;
+      padding: 1px 7px;
+      border-radius: 999px;
+      background: var(--clay-soft);
+      color: var(--clay);
+      font-family: var(--mono);
+      font-size: 0.62rem;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      vertical-align: 1px;
+    }
+
+    .earlier-news { margin-top: 12px; }
+
+    .earlier-news summary {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface-tint);
+      color: var(--muted);
+      font-size: 0.76rem;
+      font-weight: 500;
+      cursor: pointer;
+      list-style: none;
+      transition: all 0.16s ease;
+    }
+    .earlier-news summary::-webkit-details-marker { display: none; }
+    .earlier-news summary::before { content: '+'; font-family: var(--mono); font-size: 0.85rem; }
+    .earlier-news[open] summary::before { content: '−'; }
+    .earlier-news summary:hover { color: var(--heading); border-color: var(--border-strong); }
+    .earlier-news .news-list { margin-top: 8px; }
+
+    /* Research Card */
+    .publication-list { display: grid; gap: 18px; }
+
+    .publication {
+      display: grid;
+      grid-template-columns: 186px minmax(0, 1fr);
+      gap: 24px;
+      padding: 20px;
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      background: var(--surface-tint);
+      align-items: start;
+      transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .publication:hover {
+      border-color: var(--border-strong);
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-soft);
+    }
+
+    .paper-thumb {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      aspect-ratio: 720 / 474;
+      border-radius: 11px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: #ffffff;
+      padding: 6px;
+      box-shadow: 0 6px 18px -6px rgba(24, 34, 38, 0.1);
+    }
+
+    .paper-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+
+    .publication h3 {
+      margin: 0 0 6px;
+      font-size: 1.02rem;
+      font-weight: 600;
+      line-height: 1.42;
+      color: var(--heading);
+    }
+    .publication h3 a { color: var(--heading); }
+    .publication h3 a:hover { color: var(--accent); }
+
+    .pub-authors {
+      margin: 0;
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+    .pub-authors .me {
+      color: var(--heading);
+      font-weight: 600;
+      text-decoration: underline;
+      text-decoration-color: var(--clay);
+      text-underline-offset: 3px;
+    }
+
+    .pub-venue {
+      margin: 5px 0 0;
+      font-size: 0.8rem;
+      color: var(--sage);
+      font-weight: 500;
+    }
+
+    .pub-description {
+      margin: 9px 0 0;
+      font-size: 0.83rem;
+      color: var(--muted);
+      line-height: 1.6;
+    }
+
+    .pub-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 13px;
+    }
+
+    .pub-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 4px 11px;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface-solid);
+      color: var(--ink);
+      font-size: 0.74rem;
+      font-weight: 500;
+      text-decoration: none;
+      transition: all 0.15s ease;
+    }
+
+    .pub-button:hover {
+      border-color: var(--accent);
+      color: var(--accent-deep);
+      text-decoration: none;
+    }
+
+    /* Timeline (Education, Experience & Teaching) */
+    .timeline { display: grid; }
+
+    .timeline-entry {
+      display: grid;
+      grid-template-columns: var(--date-col) minmax(0, 1fr);
+      gap: 20px;
+      padding: 18px 0;
+      border-bottom: 1px dashed var(--border);
+      align-items: start;
+    }
+
+    .timeline-entry:first-child { padding-top: 4px; }
+    .timeline-entry:last-child { border-bottom: 0; padding-bottom: 4px; }
+
+    .entry-date {
+      font-family: var(--mono);
+      font-size: 0.76rem;
+      font-weight: 500;
+      color: var(--faint);
+      line-height: 1.55;
+      padding-top: 3px;
+    }
+
+    .date-note {
+      display: block;
+      font-size: 0.67rem;
+      color: var(--sage);
+      margin-top: 2px;
+    }
+
+    .entry-heading {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 16px;
+    }
+
+    .timeline-entry h3 {
+      margin: 0;
+      font-size: 0.98rem;
+      font-weight: 600;
+      color: var(--heading);
+      line-height: 1.38;
+    }
+
+    .entry-org {
+      margin: 3px 0 0;
+      font-size: 0.84rem;
+      color: var(--accent);
+      font-weight: 500;
+    }
+
+    .entry-sub {
+      margin: 2px 0 0;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    .entry-desc {
+      margin: 7px 0 0;
+      font-size: 0.84rem;
+      color: var(--ink);
+      line-height: 1.62;
+    }
+    .entry-desc strong { color: var(--heading); font-weight: 600; }
+
+    .emblem {
+      flex: 0 0 auto;
+      width: 50px;
+      height: 50px;
+      padding: 0;
+      border-radius: 50%;
+      border: none;
+      background: transparent;
+      display: grid;
+      place-items: center;
+    }
+
+    [data-theme="dark"] .emblem {
+      background: rgba(255, 255, 255, 0.92);
+      padding: 2px;
+    }
+
+    .emblem img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      border-radius: 50%;
+    }
+
+    .emblem.emblem-square,
+    .emblem.emblem-square img {
+      border-radius: 4px;
+    }
+
+    .emblem.emblem-square {
+      padding: 4px;
+    }
+
+    /* Honors (Hao Shen compact two-line style: title + awarding institution) */
+    .honors-list { margin: 0; padding: 0; list-style: none; }
+
+    .honors-list li {
+      display: grid;
+      grid-template-columns: var(--date-col) minmax(0, 1fr);
+      gap: 20px;
+      padding: 13px 0;
+      border-bottom: 1px dashed var(--border);
+      align-items: start;
+    }
+
+    .honors-list li:last-child { border-bottom: 0; }
+    .honors-list h3 { margin: 0; font-size: 0.94rem; font-weight: 600; color: var(--heading); line-height: 1.38; }
+    .honors-list p { margin: 3px 0 0; font-size: 0.81rem; color: var(--muted); line-height: 1.5; }
+    .zh-inline { color: var(--muted); font-size: 0.83rem; }
+
+    /* Misc */
+    .misc-card {
+      padding: 18px 22px;
+      border-radius: 16px;
+      border: 1px solid var(--border);
+      background: var(--surface-tint);
+      font-size: 0.86rem;
+      color: var(--muted);
+    }
+
+    .misc-card h3 {
+      margin: 0 0 8px;
+      font-family: var(--serif);
+      font-size: 1.04rem;
+      font-weight: 600;
+      color: var(--heading);
+    }
+
+    .misc-card p { margin: 0 0 6px; line-height: 1.62; }
+    .misc-card p:last-child { margin-bottom: 0; }
+    .misc-card strong { color: var(--heading); font-weight: 600; }
+
+    /* Minimal light footer */
+    footer {
+      padding: 28px 0 40px;
+      border-top: 1px solid var(--border);
+      color: var(--faint);
+      font-size: 0.78rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .footer-inner a { color: var(--muted); }
+    .footer-inner a:hover { color: var(--heading); }
+
+    @media (max-width: 960px) {
+      .page-layout { grid-template-columns: 232px minmax(0, 1fr); gap: 28px; }
+      .main-content { padding: 34px 32px 16px; }
+      .publication { grid-template-columns: 152px minmax(0, 1fr); gap: 18px; }
+    }
+
+    @media (max-width: 760px) {
+      .site-nav {
+        position: fixed;
+        inset: 64px 16px auto;
+        display: none;
+        flex-direction: column;
+        align-items: stretch;
+        padding: 10px;
+        border-radius: 16px;
+        border: 1px solid var(--border-strong);
+        background: var(--surface-solid);
+        box-shadow: var(--shadow-card);
+      }
+      .site-nav.open { display: flex; }
+      .site-nav a { padding: 10px 12px; }
+      .nav-toggle { display: inline-grid; }
+      .page-layout { grid-template-columns: 1fr; padding-top: 28px; }
+      .author-profile { position: static; }
+      .main-content { padding: 28px 22px 12px; }
+    }
+
+    @media (max-width: 540px) {
+      .container { width: min(var(--max-width), calc(100% - 28px)); }
+      .publication { grid-template-columns: 1fr; }
+      .news-item, .timeline-entry, .honors-list li { grid-template-columns: 1fr; gap: 4px; }
+      .emblem { width: 46px; height: 46px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .ambient-orb { animation: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="ambient-orb orb-1"></div>
+    <div class="ambient-orb orb-2"></div>
+  </div>
+
+  <header class="masthead">
+    <div class="container masthead-inner">
+      <a class="site-title" href="#about">Tian Cui</a>
+      <div class="nav-right">
+        <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+          <a href="#about" class="active">About</a>
+          <a href="#news">News</a>
+          <a href="#education">Education</a>
+          <a href="#research">Research</a>
+          <a href="#experience">Experience</a>
+          <a href="#teaching">Teaching</a>
+          <a href="#honors">Honors</a>
+        </nav>
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle dark mode" title="Toggle theme">
+          <i class="fa-regular fa-moon" aria-hidden="true"></i>
+        </button>
+        <button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+          <i class="fa-solid fa-bars" aria-hidden="true"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container page-layout" id="main">
+    <!-- Refined Sticky Author Card -->
+    <aside class="author-profile" aria-label="Author Profile">
+      <div class="author-photo">
+        <img src="assets/avatar.jpg" alt="Smiling Mitya avatar for Tian Cui" />
+      </div>
+
+      <div class="author-header">
+        <h2 class="author-name">Tian Cui</h2>
+        <span class="author-zh" lang="zh-Hans">崔添</span>
+        <p class="author-tagline">Formal Mathematics,<br />AI for Mathematics</p>
+      </div>
+
+      <ul class="profile-list">
+        <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span>Beijing, China</span></li>
+        <li><i class="fa-solid fa-building-columns" aria-hidden="true"></i><a href="https://www.sdu.edu.cn/" target="_blank" rel="noopener noreferrer">Shandong University</a></li>
+        <li><i class="fa-regular fa-envelope" aria-hidden="true"></i><a href="mailto:ct@mail.sdu.edu.cn">ct@mail.sdu.edu.cn</a></li>
+        <li><i class="fa-brands fa-github" aria-hidden="true"></i><a href="https://github.com/Tristan-sdu" target="_blank" rel="noopener noreferrer">github.com/Tristan-sdu</a></li>
+      </ul>
+    </aside>
+
+    <!-- Main Frosted Porcelain Content -->
+    <div class="main-content">
+      <!-- About -->
+      <section class="content-section bio" id="about">
+        <p class="kicker">Shandong University · AMSS, CAS</p>
+        <h1>Greetings! This is Tian Cui.</h1>
+        <p class="degree-line">B.S. Student in Mathematics, Shandong University (2022 – 2027) · Research Intern at AMSS, CAS</p>
+
+        <p>I am an undergraduate student at the School of Mathematics, Shandong University (expected June 2027). Since June 2026, I have been a Research Intern at the <strong>State Key Laboratory of Mathematical Sciences (SKLMS)</strong>, Academy of Mathematics and Systems Science (AMSS), Chinese Academy of Sciences, where I am fortunate to be advised by Prof. <a href="http://www.mmrc.iss.ac.cn/~lzhi/" target="_blank" rel="noopener noreferrer">Lihong Zhi</a>.</p>
+
+        <p>My research focuses on <strong>formal mathematics</strong>, <strong>automated theorem proving</strong>, and <strong>AI for mathematics</strong>, with particular interest in building reliable, verifiable reasoning systems in Lean 4 and combining formal methods with modern AI.</p>
+
+        <p>Previously, I worked as a Research Assistant on reinforcement learning and AI4Math with Prof. Zhiwei Xu at Shandong University, and participated in a joint mathematical formalization initiative between BICMR (Peking University) and Ubiquant.</p>
+
+        <div class="hero-actions">
+          <button class="action-pill primary" id="copy-email" type="button">
+            <i class="fa-regular fa-envelope" aria-hidden="true"></i>
+            <span>ct@mail.sdu.edu.cn</span>
+          </button>
+          <a class="action-pill" href="https://github.com/Tristan-sdu" target="_blank" rel="noopener noreferrer">
+            <i class="fa-brands fa-github" aria-hidden="true"></i>
+            <span>GitHub</span>
+          </a>
+          <a class="action-pill" href="#research">
+            <i class="fa-regular fa-file-lines" aria-hidden="true"></i>
+            <span>Selected Research</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- What's New -->
+      <section class="content-section" id="news">
+        <div class="sec-head">
+          <h2>What’s New</h2>
+        </div>
+        <ul class="news-list">
+          <li class="news-item">
+            <time class="news-date" datetime="2026-12">Dec 2026</time>
+            <span>Awarded the <strong>President’s Scholarship</strong> of Shandong University and my third <strong>National Scholarship</strong>.<span class="badge-new">NEW</span></span>
+          </li>
+          <li class="news-item">
+            <time class="news-date" datetime="2026-12">Dec 2026</time>
+            <span>Our paper <a href="https://arxiv.org/abs/2608.02295" target="_blank" rel="noopener noreferrer">MechGeo</a> has been accepted to <strong>AAAI 2027</strong>!<span class="badge-new">NEW</span></span>
+          </li>
+          <li class="news-item">
+            <time class="news-date" datetime="2026-08">Aug 2026</time>
+            <span><a href="https://github.com/google-deepmind/superhuman/tree/main/imobench" target="_blank" rel="noopener noreferrer"><strong>Google DeepMind updated IMO Bench</strong></a> to resolve formalization issues we reported in two geometry problems (<strong>PB-Basic-028</strong> and <strong>PB-Advanced-010</strong>), acknowledging the MechGeo Research Team.</span>
+          </li>
+          <li class="news-item">
+            <time class="news-date" datetime="2026-06">Jun 2026</time>
+            <span>Our paper <a href="https://icml.cc/virtual/2026/82606" target="_blank" rel="noopener noreferrer">LeanRefiner</a> has been accepted to the <strong>ICML 2026 AI4Math Workshop</strong>!</span>
+          </li>
+        </ul>
+
+        <details class="earlier-news">
+          <summary>Earlier updates</summary>
+          <ul class="news-list">
+            <li class="news-item">
+              <time class="news-date" datetime="2024-11">Nov 2024</time>
+              <span>Joined the joint mathematical formalization project between <strong>BICMR (Peking University)</strong> and <strong>Ubiquant</strong>.</span>
+            </li>
+            <li class="news-item">
+              <time class="news-date" datetime="2024-08">Aug 2024</time>
+              <span>Completed the BICMR <strong>AI for Mathematics Formalization and Theorem Proving Seminar</strong> with distinction.</span>
+            </li>
+          </ul>
+        </details>
+      </section>
+
+      <!-- Education -->
+      <section class="content-section" id="education">
+        <div class="sec-head">
+          <h2>Education</h2>
+        </div>
+        <div class="timeline">
+          <article class="timeline-entry">
+            <div class="entry-date">Sep 2022 – Jun 2027<span class="date-note">Expected</span></div>
+            <div>
+              <div class="entry-heading">
+                <div>
+                  <h3>Shandong University</h3>
+                  <p class="entry-sub">B.S. in Mathematics and Applied Mathematics (Data Science &amp; Big Data) · Jinan, China</p>
+                </div>
+                <div class="emblem">
+                  <img src="assets/logos/sdu.svg" alt="Shandong University emblem" loading="lazy" />
+                </div>
+              </div>
+              <p class="entry-desc">GPA: <strong>93.55/100</strong> · Rank: <strong>1/55</strong></p>
+            </div>
+          </article>
+
+          <article class="timeline-entry">
+            <div class="entry-date">Sep 2019 – Jun 2022</div>
+            <div>
+              <div class="entry-heading">
+                <div>
+                  <h3>Jiangsu Yancheng Middle School</h3>
+                  <p class="entry-sub">Yancheng, China</p>
+                </div>
+                <div class="emblem">
+                  <img src="assets/logos/ychs.svg" alt="Jiangsu Yancheng Middle School emblem" loading="lazy" />
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Selected Research -->
+      <section class="content-section" id="research">
+        <div class="sec-head">
+          <h2>Selected Research</h2>
+        </div>
+
+        <div class="publication-list">
+          <article class="publication">
+            <a class="paper-thumb" href="https://arxiv.org/pdf/2608.02295" target="_blank" rel="noopener noreferrer" aria-label="Open MechGeo PDF">
+              <img src="assets/papers/mechgeo.webp" alt="MechGeo framework overview" loading="lazy" decoding="async" />
+            </a>
+            <div>
+              <h3><a href="https://arxiv.org/abs/2608.02295" target="_blank" rel="noopener noreferrer">MechGeo: Autoformalizing and Proving Euclidean Geometry in Lean 4</a></h3>
+              <p class="pub-authors">Hao Shen<sup>*</sup>, Junyu Guo<sup>*</sup>, <span class="me">Tian Cui</span>, Yuxuan Xiao, Lihong Zhi<sup>†</sup></p>
+              <p class="pub-venue">AAAI Conference on Artificial Intelligence (AAAI 2027), accepted</p>
+              <p class="pub-description">A Mathlib-native agentic framework for faithful autoformalization, certified proof construction, and counterexample-guided diagnosis in Euclidean geometry.</p>
+              <div class="pub-buttons">
+                <a class="pub-button" href="https://arxiv.org/pdf/2608.02295" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i> PDF</a>
+                <a class="pub-button" href="https://arxiv.org/abs/2608.02295" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-link" aria-hidden="true"></i> arXiv</a>
+                <a class="pub-button" href="https://github.com/MechMath/MechGeoBench" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i> Benchmark</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="publication">
+            <a class="paper-thumb" href="https://icml.cc/virtual/2026/82606" target="_blank" rel="noopener noreferrer" aria-label="Open LeanRefiner ICML page">
+              <img src="assets/papers/leanrefiner.webp" alt="LeanRefiner architecture overview" loading="lazy" decoding="async" />
+            </a>
+            <div>
+              <h3><a href="https://icml.cc/virtual/2026/82606" target="_blank" rel="noopener noreferrer">LeanRefiner: Agentic Global-to-Local Optimization of Lean Proofs</a></h3>
+              <p class="pub-authors"><span class="me">Tian Cui</span>, Bin Zhang, Changwei Wang, Zhiwei Xu, Zeyang Liu</p>
+              <p class="pub-venue">ICML 2026 Workshop on AI for Math (AI4Math @ ICML 2026)</p>
+              <p class="pub-description">A verifier-guided, two-agent framework that shortens and restructures verified Lean 4 proofs via theorem-level global restructuring and pattern-guided local reduction under strict Lean kernel verification.</p>
+              <div class="pub-buttons">
+                <a class="pub-button" href="https://openreview.net/forum?id=60bd3O67QA" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-link" aria-hidden="true"></i> OpenReview</a>
+                <a class="pub-button" href="https://icml.cc/virtual/2026/82606" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-globe" aria-hidden="true"></i> ICML</a>
+                <a class="pub-button" href="https://github.com/Tristan-sdu/LeanRefiner" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i> Code</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Experience -->
+      <section class="content-section" id="experience">
+        <div class="sec-head">
+          <h2>Experience</h2>
+        </div>
+        <div class="timeline">
+          <article class="timeline-entry">
+            <div class="entry-date">Jun 2026 – Present</div>
+            <div>
+              <div class="entry-heading">
+                <div>
+                  <h3>Research Intern</h3>
+                  <p class="entry-org">Academy of Mathematics and Systems Science, CAS</p>
+                  <p class="entry-sub">State Key Laboratory of Mathematical Sciences (SKLMS) · Beijing</p>
+                </div>
+                <div class="emblem emblem-square">
+                  <img src="assets/logos/amss.svg" alt="AMSS, CAS emblem" loading="lazy" />
+                </div>
+              </div>
+              <p class="entry-desc">AI for Mathematics and Automated Theorem Proving, advised by Prof. Lihong Zhi.</p>
+            </div>
+          </article>
+
+          <article class="timeline-entry">
+            <div class="entry-date">Sep 2025 – May 2026</div>
+            <div>
+              <div class="entry-heading">
+                <div>
+                  <h3>Research Assistant</h3>
+                  <p class="entry-org">Shandong University</p>
+                  <p class="entry-sub">School of Artificial Intelligence · Jinan</p>
+                </div>
+                <div class="emblem">
+                  <img src="assets/logos/sdu.svg" alt="Shandong University emblem" loading="lazy" />
+                </div>
+              </div>
+              <p class="entry-desc">Reinforcement Learning and AI for Mathematics, with Prof. Zhiwei Xu.</p>
+            </div>
+          </article>
+
+          <article class="timeline-entry">
+            <div class="entry-date">Nov 2024 – Nov 2025</div>
+            <div>
+              <div class="entry-heading">
+                <div>
+                  <h3>AI4Math Intern</h3>
+                  <p class="entry-org">Peking University &amp; Ubiquant · Joint Project</p>
+                  <p class="entry-sub">BICMR · Beijing</p>
+                </div>
+                <div class="emblem">
+                  <img src="assets/logos/pku.svg" alt="Peking University emblem" loading="lazy" />
+                </div>
+              </div>
+              <p class="entry-desc">Formalization of mathematical theorems in Lean 4, semantic verification, and benchmark dataset development.</p>
+            </div>
+          </article>
+
+          <article class="timeline-entry">
+            <div class="entry-date">Jul – Aug 2024</div>
+            <div>
+              <div class="entry-heading">
+                <div>
+                  <h3>Seminar Participant</h3>
+                  <p class="entry-org">Peking University</p>
+                  <p class="entry-sub">BICMR · Beijing</p>
+                </div>
+                <div class="emblem">
+                  <img src="assets/logos/pku.svg" alt="Peking University emblem" loading="lazy" />
+                </div>
+              </div>
+              <p class="entry-desc">AI for Mathematics Formalization and Theorem Proving Seminar.</p>
+            </div>
+          </article>
+
+          <article class="timeline-entry">
+            <div class="entry-date">Jun 2023 – Jun 2024</div>
+            <div>
+              <div class="entry-heading">
+                <div>
+                  <h3>President</h3>
+                  <p class="entry-org">SDU Student Table Tennis Association</p>
+                  <p class="entry-sub">Jinan, China</p>
+                </div>
+                <div class="emblem">
+                  <img src="assets/logos/sdu.svg" alt="Shandong University emblem" loading="lazy" />
+                </div>
+              </div>
+              <p class="entry-desc">Campus-wide and multi-campus tournament organization.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Teaching -->
+      <section class="content-section" id="teaching">
+        <div class="sec-head">
+          <h2>Teaching</h2>
+        </div>
+        <div class="timeline">
+          <article class="timeline-entry">
+            <div class="entry-date">Nov 2024 – Nov 2025</div>
+            <div>
+              <div class="entry-heading">
+                <div>
+                  <h3>Teaching Assistant</h3>
+                  <p class="entry-org">Peking University</p>
+                  <p class="entry-sub">BICMR · Beijing</p>
+                </div>
+              </div>
+              <p class="entry-desc">Formalized Abstract Algebra Practice Course.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Honors & Awards -->
+      <section class="content-section" id="honors">
+        <div class="sec-head">
+          <h2>Honors &amp; Awards</h2>
+        </div>
+        <ul class="honors-list">
+          <li>
+            <span class="entry-date">2026</span>
+            <div>
+              <h3>President’s Scholarship</h3>
+              <p>Shandong University</p>
+            </div>
+          </li>
+          <li>
+            <span class="entry-date">2026</span>
+            <div>
+              <h3>National Scholarship</h3>
+              <p>Ministry of Education, China</p>
+            </div>
+          </li>
+          <li>
+            <span class="entry-date">2025</span>
+            <div>
+              <h3>National Scholarship</h3>
+              <p>Ministry of Education, China</p>
+            </div>
+          </li>
+          <li>
+            <span class="entry-date">2024</span>
+            <div>
+              <h3>National Scholarship</h3>
+              <p>Ministry of Education, China</p>
+            </div>
+          </li>
+          <li>
+            <span class="entry-date">2023 – 2026</span>
+            <div>
+              <h3>First-Class Merit Student Scholarship (4×)</h3>
+              <p>Shandong University</p>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <!-- Miscellaneous -->
+      <section class="content-section" id="misc">
+        <div class="sec-head">
+          <h2>Miscellaneous</h2>
+        </div>
+        <div class="misc-card">
+          <p>Outside research, I stay energized through <strong>table tennis, swimming, running, and fitness</strong>, and unwind with <strong>piano accompaniment</strong> and <strong>daily cooking</strong>.</p>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <span>© 2026 Tian Cui (崔添) · Beijing, China</span>
+      <span><a href="mailto:ct@mail.sdu.edu.cn">ct@mail.sdu.edu.cn</a> · Updated December 2026</span>
+    </div>
+  </footer>
+
+  <script>
+    const root = document.documentElement;
+    const themeToggle = document.getElementById('theme-toggle');
+    const themeIcon = themeToggle.querySelector('i');
+
+    themeToggle.addEventListener('click', () => {
+      const next = root.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
+      root.setAttribute('data-theme', next);
+      themeIcon.className = next === 'dark' ? 'fa-regular fa-sun' : 'fa-regular fa-moon';
+    });
+
+    const navToggle = document.getElementById('nav-toggle');
+    const siteNav = document.getElementById('site-nav');
+    const navIcon = navToggle.querySelector('i');
+
+    navToggle.addEventListener('click', () => {
+      const open = siteNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', String(open));
+      navIcon.className = open ? 'fa-solid fa-xmark' : 'fa-solid fa-bars';
+    });
+
+    siteNav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded', 'false');
+      navIcon.className = 'fa-solid fa-bars';
+    }));
+
+    const sections = [...document.querySelectorAll('.content-section[id]')];
+    const links = [...siteNav.querySelectorAll('a[href^="#"]')];
+
+    function updateActive() {
+      const marker = window.scrollY + 135;
+      let current = sections[0].id;
+      sections.forEach(s => { if (s.offsetTop <= marker) current = s.id; });
+      links.forEach(a => a.classList.toggle('active', a.getAttribute('href') === `#${current}`));
+    }
+    updateActive();
+    window.addEventListener('scroll', updateActive, { passive: true });
+
+    const copyBtn = document.getElementById('copy-email');
+    copyBtn.addEventListener('click', () => {
+      if (navigator.clipboard) navigator.clipboard.writeText('ct@mail.sdu.edu.cn').catch(() => {});
+      const span = copyBtn.querySelector('span');
+      const prev = span.textContent;
+      span.textContent = 'Copied!';
+      setTimeout(() => { span.textContent = prev; }, 1600);
+    });
+  </script>
+</body>
+</html>

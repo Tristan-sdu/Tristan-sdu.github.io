@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <g stroke="#264662" stroke-width="4.5" stroke-linejoin="bevel" stroke-linecap="butt">
+    <polygon points="43.7,6.2 93.8,43.7 56.3,93.8 6.2,56.3" />
+    <line x1="43.7" y1="6.2" x2="43.7" y2="56.3" />
+    <line x1="43.7" y1="43.7" x2="93.8" y2="43.7" />
+    <line x1="56.3" y1="43.7" x2="56.3" y2="93.8" />
+    <line x1="6.2" y1="56.3" x2="56.3" y2="56.3" />
+  </g>
+  <rect x="6.2" y="6.2" width="87.6" height="87.6" stroke="#264662" stroke-width="4.5" stroke-linejoin="miter" />
+</svg>
